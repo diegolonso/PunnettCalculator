@@ -1,0 +1,186 @@
+
+/* GENETICS LAB */
+/* Diseño visual de la aplicación */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f5f3;
+    color: #263b40;
+}
+
+/* Encabezado */
+
+header {
+    background: linear-gradient(135deg, #123b40, #16836c);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+header h2 {
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+header p {
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+/* Contenido principal */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+    color: #123b40;
+}
+
+header h2 {
+    color: white;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Selección de progenitores */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+select {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #b8ccc5;
+    border-radius: 10px;
+    background: #f8faf9;
+    color: #123b40;
+}
+
+/* Botón de cálculo */
+
+button {
+    width: 100%;
+    padding: 16px;
+    margin: 25px 0;
+    background-color: #16836c;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #106653;
+}
+
+/* Cuadro de Punnett */
+
+table {
+    width: 100%;
+    max-width: 550px;
+    margin: 25px auto;
+    border-spacing: 6px;
+    table-layout: fixed;
+}
+
+th, td {
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+    border-radius: 8px;
+}
+
+th {
+    background-color: #123b40;
+    color: white;
+}
+
+td {
+    background-color: #dcf3e8;
+    font-weight: bold;
+}
+
+.AA {
+    background-color: #b0e4c8;
+}
+
+.Aa {
+    background-color: #dcf3e8;
+}
+
+.aa {
+    background-color: #fce6b7;
+}
+
+/* Resultados */
+
+#genotipos, #fenotipos {
+    background-color: #edf5f1;
+    padding: 20px;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #123b40;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    th, td {
+        padding: 12px;
+        font-size: 18px;
+    }
+}
