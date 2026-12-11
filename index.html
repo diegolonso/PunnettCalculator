@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genetics Lab - Calculadora de Punnett</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🧬 GENETICS LAB</h1>
+        <h2>Calculadora de Punnett</h2>
+        <p>Laboratorio virtual de genética mendeliana</p>
+    </header>
+
+    <main>
+
+        <section class="introduccion">
+            <h2>Explorando la herencia genética</h2>
+            <p>Selecciona los genotipos de los progenitores
+            para calcular las probabilidades de herencia
+            de sus descendientes.</p>
+        </section>
+
+        <section class="calculadora">
+
+            <h2>Cruzamiento monohíbrido</h2>
+
+            <label for="padre">Progenitor 1:</label>
+            <select id="padre">
+                <option value="AA">AA - Homocigoto dominante</option>
+                <option value="Aa" selected>Aa - Heterocigoto</option>
+                <option value="aa">aa - Homocigoto recesivo</option>
+            </select>
+
+            <label for="madre">Progenitor 2:</label>
+            <select id="madre">
+                <option value="AA">AA - Homocigoto dominante</option>
+                <option value="Aa" selected>Aa - Heterocigoto</option>
+                <option value="aa">aa - Homocigoto recesivo</option>
+            </select>
+
+            <button onclick="calcularPunnett()">
+                Calcular cruzamiento
+            </button>
+
+            <h2>Cuadro de Punnett</h2>
+
+            <div id="cuadroPunnett"></div>
+
+            <h2>Probabilidades genotípicas</h2>
+
+            <div id="genotipos"></div>
+
+            <h2>Probabilidades fenotípicas</h2>
+
+            <div id="fenotipos"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desarrollado por Diego Alonso Gómez González</p>
+        <p>Innovación educativa | Educación STEM+</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
